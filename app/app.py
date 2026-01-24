@@ -2,6 +2,7 @@ from flask import Flask, render_template, request, jsonify, session
 import os
 import json
 import pandas as pd
+import polars as pl
 import base64
 app = Flask(__name__, static_folder='static')
 app.secret_key = "UAHjbd,sndnk;nfjdbfhbchdfdjcx,:l"
