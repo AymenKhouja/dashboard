@@ -114,8 +114,6 @@ data = {
 
 JOBS_DF = pd.DataFrame(data)
 
-print(JOBS_DF)
-
 
 
 
